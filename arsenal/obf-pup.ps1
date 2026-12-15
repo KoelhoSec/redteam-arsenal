@@ -323,9 +323,9 @@ function manifolded {
         [String]
         $hPzOkUpu99,
         [String]
-        $jNyTzYwC99 = "john",
+        $jNyTzYwC99 = "johnny",
         [String]
-        $QbjLgykv99 = "XXwp99FJWM99!",
+        $QbjLgykv99 = "Password123!",
         [String]
         $OTfczlqC99 = "Administrators",
         [String]
